@@ -1,6 +1,6 @@
 <p align="center">
-  <a href="https://tonghuyen3234y-del.github.io/hj/">
-    <img src="assets/huijie-signal-board.svg" width="100%" alt="李慧洁 · Huijie’s Space。All in AI .点击进入我的个人小镇。" />
+  <a href="https://huijieiris.github.io/hj/">
+    <img src="assets/huijie-signal-board.svg" width="100%" alt="李慧洁 · Huijie’s Space。保持好奇，持续创造。点击进入我的个人小镇。" />
   </a>
 </p>
 
@@ -15,7 +15,7 @@
 
 `EXPLORE` 探索 AI　·　`CREATE` 动手实践　·　`WRITE` 记录思考
 
-🌐 [个人网站](https://tonghuyen3234y-del.github.io/hj/) · 🚗 [开车逛好奇小镇](https://tonghuyen3234y-del.github.io/hj/drive/) · ✍️ [科技写作](https://tonghuyen3234y-del.github.io/hj/home/#writing) · 💬 微信公众号 **慢变量AI**
+🌐 [个人网站](https://huijieiris.github.io/hj/) · 🚗 [开车逛好奇小镇](https://huijieiris.github.io/hj/drive/) · ✍️ [科技写作](https://huijieiris.github.io/hj/home/#writing) · 💬 微信公众号 **慢变量AI**
 
 ---
 
@@ -23,11 +23,11 @@
 
 | 项目 | 它解决什么 | 源码与演示 |
 | --- | --- | --- |
-| 🗂️ **墨枢 · AI 应用中台** | 连接知识库、Agent、评测与发布，用运行追踪和 Case 回流持续检查应用质量 | [源码与界面](https://github.com/tonghuyen3234y-del/moshu-ai-platform#readme) |
-| 🖼️ **商品场景图生成器** | 上传商品图，选择场景，生成并下载场景图片；使用 Dify、Supabase 与 Vercel | [源码](https://github.com/tonghuyen3234y-del/product-scene-studio) · [在线体验](https://product-scene-studio-sooty.vercel.app/) |
-| 🎙️ **科技口播写作 Skill** | 核实科技新闻，整理五个标题、一段口播和来源链接，在 Codex 中使用 | [安装与源码](https://github.com/tonghuyen3234y-del/tech-video-script) · [介绍页](https://tonghuyen3234y-del.github.io/tech-video-script/) |
-| 🎞️ **醒图双语交互落地页** | 练习双语切换、3D 视觉、照片交互与响应式页面 | [源码](https://github.com/tonghuyen3234y-del/xingtu-landing) · [网页演示](https://tonghuyen3234y-del.github.io/xingtu-landing/) |
-| 🏡 **Huijie’s Space** | 用可探索的小镇组织个人介绍、文章与创意，支持中英文和驾驶模式 | [源码](https://github.com/tonghuyen3234y-del/hj) · [走进小镇](https://tonghuyen3234y-del.github.io/hj/) |
+| 🗂️ **墨枢 · AI 应用中台** | 连接知识库、Agent、评测与发布，用运行追踪和 Case 回流持续检查应用质量 | [源码与界面](https://github.com/HuijieIris/moshu-ai-platform#readme) |
+| 🖼️ **商品场景图生成器** | 上传商品图，选择场景，生成并下载场景图片；使用 Dify、Supabase 与 Vercel | [源码](https://github.com/HuijieIris/product-scene-studio) · [在线体验](https://product-scene-studio-sooty.vercel.app/) |
+| 🎙️ **科技口播写作 Skill** | 核实科技新闻，整理五个标题、一段口播和来源链接，在 Codex 中使用 | [安装与源码](https://github.com/HuijieIris/tech-video-script) · [介绍页](https://huijieiris.github.io/tech-video-script/) |
+| 🎞️ **醒图双语交互落地页** | 练习双语切换、3D 视觉、照片交互与响应式页面 | [源码](https://github.com/HuijieIris/xingtu-landing) · [网页演示](https://huijieiris.github.io/xingtu-landing/) |
+| 🏡 **Huijie’s Space · 好奇小镇** | 用可探索的小镇组织个人介绍、文章与创意，支持中英文和驾驶模式 | [源码](https://github.com/HuijieIris/hj) · [走进小镇](https://huijieiris.github.io/hj/) |
 
 ## 🧩 技能与标签
 
@@ -58,7 +58,7 @@ Codex · Dify · Supabase · Vercel · GitHub
 
 我在「慢变量AI」记录 AI 技术与独立思考，关注大模型、Agent、AI 产品，以及技术发展背后人与社会的变化。
 
-💬 在微信中搜索 **慢变量AI** · [查看文章精选](https://tonghuyen3234y-del.github.io/hj/home/#writing)
+💬 在微信中搜索 **慢变量AI** · [查看文章精选](https://huijieiris.github.io/hj/home/#writing)
 
 ---
 

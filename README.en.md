@@ -1,4 +1,4 @@
-<p align="center"><a href="https://tonghuyen3234y-del.github.io/hj/"><img src="assets/huijie-signal-board.svg" width="100%" alt="Huijie Li. Stay curious. Keep creating. Open my personal town." /></a></p>
+<p align="center"><a href="https://huijieiris.github.io/hj/"><img src="assets/huijie-signal-board.svg" width="100%" alt="Huijie Li. Stay curious. Keep creating. Open my personal town." /></a></p>
 <p align="center"><a href="README.md">中文</a></p>
 
 ## 👋 Hi, I’m Huijie Li (Iris)
@@ -9,7 +9,7 @@
 
 I enjoy exploring AI products, agents, and creative tools. I write about technology and everyday life on my WeChat publication, **慢变量AI / Slow Variables**.
 
-🌐 [My website](https://tonghuyen3234y-del.github.io/hj/en/home/) · 🚗 [Explore the town](https://tonghuyen3234y-del.github.io/hj/en/drive/) · ✍️ [Writing](https://tonghuyen3234y-del.github.io/hj/en/home/#writing)
+🌐 [My website](https://huijieiris.github.io/hj/en/home/) · 🚗 [Explore the town](https://huijieiris.github.io/hj/en/drive/) · ✍️ [Writing](https://huijieiris.github.io/hj/en/home/#writing)
 
 ---
 
@@ -17,11 +17,11 @@ I enjoy exploring AI products, agents, and creative tools. I write about technol
 
 | Project | What it does | Source & demo |
 | --- | --- | --- |
-| **Moshu · AI Application Platform** | Connects knowledge bases, agents, evaluation, publishing, and runtime tracing, with case feedback for regression checks | [Source & screenshots](https://github.com/tonghuyen3234y-del/moshu-ai-platform#readme) |
-| **Product Scene Studio** | Upload a product image, choose a scene, then generate and download images with Dify, Supabase, and Vercel | [Source](https://github.com/tonghuyen3234y-del/product-scene-studio) · [Demo](https://product-scene-studio-sooty.vercel.app/) |
-| **Tech Video Script Skill** | A Codex skill for checking technology news and preparing five titles, a short script, and source links | [Install & source](https://github.com/tonghuyen3234y-del/tech-video-script) · [Overview](https://tonghuyen3234y-del.github.io/tech-video-script/) |
-| **Xingtu Interactive Landing Page** | A bilingual frontend recreation exploring 3D visuals, photo interactions, and responsive design | [Source](https://github.com/tonghuyen3234y-del/xingtu-landing) · [Demo](https://tonghuyen3234y-del.github.io/xingtu-landing/) |
-| **Huijie’s Space** | A bilingual personal town with writing, ideas, and a driving exploration mode | [Source](https://github.com/tonghuyen3234y-del/hj) · [Step inside](https://tonghuyen3234y-del.github.io/hj/) |
+| **Moshu · AI Application Platform** | Connects knowledge bases, agents, evaluation, publishing, and runtime tracing, with case feedback for regression checks | [Source & screenshots](https://github.com/HuijieIris/moshu-ai-platform#readme) |
+| **Product Scene Studio** | Upload a product image, choose a scene, then generate and download images with Dify, Supabase, and Vercel | [Source](https://github.com/HuijieIris/product-scene-studio) · [Demo](https://product-scene-studio-sooty.vercel.app/) |
+| **Tech Video Script Skill** | A Codex skill for checking technology news and preparing five titles, a short script, and source links | [Install & source](https://github.com/HuijieIris/tech-video-script) · [Overview](https://huijieiris.github.io/tech-video-script/) |
+| **Xingtu Interactive Landing Page** | A bilingual frontend recreation exploring 3D visuals, photo interactions, and responsive design | [Source](https://github.com/HuijieIris/xingtu-landing) · [Demo](https://huijieiris.github.io/xingtu-landing/) |
+| **Huijie’s Space** | A bilingual personal town with writing, ideas, and a driving exploration mode | [Source](https://github.com/HuijieIris/hj) · [Step inside](https://huijieiris.github.io/hj/) |
 
 ## 🧩 Practice & tools
 
