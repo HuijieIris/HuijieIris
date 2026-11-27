@@ -45,12 +45,20 @@ Codex · Dify · Supabase · Vercel · GitHub
 - **Vibe Coding**　借助 AI 编程工具尝试原型，调整交互与使用体验。
 - **科技写作**　关注大模型、AI 产品与技术变化，慢慢形成自己的判断。
 
-## ✍️ 最近写的
+## ✍️ 精选文章
 
-- [DeepSeek和MiniMax正面交锋：便宜的AI，真的更划算吗？](https://mp.weixin.qq.com/s/-7A6BenYm8seHDT0keUjEQ)
-- [AI已经可以自主写代码，大学四年究竟应该学什么？](https://mp.weixin.qq.com/s/yjDNopiw4RT6CGZwwFwl-Q)
-- [每天刷红果2小时，我们离《娱乐至死》还有多远？](https://mp.weixin.qq.com/s/63wP56oHuWgKfjFgUZLOzA)
-- [DeepSeek让AI指挥AI，看完技术原文我反而后背发凉](https://mp.weixin.qq.com/s/TY5RQpJ6Zyw6dyVXN6H_3g)
+<sub>微信公众号 <b>艾瑞斯AI</b>　·　按阅读量排序</sub>
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://mp.weixin.qq.com/s/IG7U5hnSZsBujLRRKZ65OQ"><img src="assets/cards/01-lifeifei.jpg" width="420" alt="实测！李飞飞世界模型正式开放，我试着在悬崖上造了一座古寺（阅读 5.3 万）"></a></td>
+<td width="50%" valign="top"><a href="https://mp.weixin.qq.com/s/N-nXdZm5JQVw7fULfBngdQ"><img src="assets/cards/02-riemann.jpg" width="420" alt="黎曼猜想被AI证明，对人类的未来究竟意味着什么？（阅读 2.3 万）"></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://mp.weixin.qq.com/s/LOmDK5uuOT5ap0Z4BGqe2Q"><img src="assets/cards/03-minecraft.jpg" width="420" alt="20岁小伙动用250个AI，竟然把整个地球搬进了《我的世界》！（阅读 1.7 万）"></a></td>
+<td width="50%" valign="top"><a href="https://mp.weixin.qq.com/s/a_w6VSFEnoi9nN1srGfSUg"><img src="assets/cards/04-xiaodou.jpg" width="420" alt="全网疯抢邀请码的「小豆」，到底有多好玩？（最新）"></a></td>
+</tr>
+</table>
 
 ### 艾瑞斯AI · AI & Beyond
 

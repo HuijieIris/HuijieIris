@@ -33,10 +33,18 @@ I use AI coding tools to explore prototypes and interactions, and write about wh
 
 ## ✍️ Selected writing
 
-- [DeepSeek vs. MiniMax: Is cheaper AI really better value?](https://mp.weixin.qq.com/s/-7A6BenYm8seHDT0keUjEQ)
-- [AI can already code on its own. What should four years at university teach us?](https://mp.weixin.qq.com/s/yjDNopiw4RT6CGZwwFwl-Q)
-- [Two hours of Hongguo a day: How close are we to Amusing Ourselves to Death?](https://mp.weixin.qq.com/s/63wP56oHuWgKfjFgUZLOzA)
-- [DeepSeek lets AI direct AI. Reading the technical paper gave me chills.](https://mp.weixin.qq.com/s/TY5RQpJ6Zyw6dyVXN6H_3g)
+<sub>WeChat · <b>艾瑞斯AI</b>　·　Sorted by reads</sub>
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://mp.weixin.qq.com/s/IG7U5hnSZsBujLRRKZ65OQ"><img src="assets/cards/01-lifeifei.jpg" width="420" alt="Li Fei-Fei’s world model opens to the public: I built a temple on a cliff"></a></td>
+<td width="50%" valign="top"><a href="https://mp.weixin.qq.com/s/N-nXdZm5JQVw7fULfBngdQ"><img src="assets/cards/02-riemann.jpg" width="420" alt="The Riemann hypothesis, proved by AI: what it means for humanity"></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://mp.weixin.qq.com/s/LOmDK5uuOT5ap0Z4BGqe2Q"><img src="assets/cards/03-minecraft.jpg" width="420" alt="A 20-year-old used 250 AIs to rebuild the Earth in Minecraft"></a></td>
+<td width="50%" valign="top"><a href="https://mp.weixin.qq.com/s/a_w6VSFEnoi9nN1srGfSUg"><img src="assets/cards/04-xiaodou.jpg" width="420" alt="Everyone wants an invite to Xiaodou. Is it actually fun?"></a></td>
+</tr>
+</table>
 
 ### 艾瑞斯AI · AI & Beyond
 
