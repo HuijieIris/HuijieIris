@@ -4,10 +4,10 @@
 ## 👋 Hi, I’m Huijie Li (Iris)
 
 **New graduate | AI Builder & Creator**<br />
-**Vibe Coding enthusiast | Slow Variables · Technology writing**<br />
+**Vibe Coding enthusiast | 艾瑞斯AI · Technology writing**<br />
 **Exploring AI products and agents, and turning interesting ideas into things people can try.**
 
-I enjoy exploring AI products, agents, and creative tools. I write about technology and everyday life on my WeChat publication, **慢变量AI / Slow Variables**.
+I enjoy exploring AI products, agents, and creative tools. I write about technology and everyday life on my WeChat publication, **艾瑞斯AI**.
 
 🌐 [My website](https://huijieiris.github.io/hj/en/home/) · 🚗 [Explore the town](https://huijieiris.github.io/hj/en/drive/) · ✍️ [Writing](https://huijieiris.github.io/hj/en/home/#writing)
 
@@ -38,11 +38,11 @@ I use AI coding tools to explore prototypes and interactions, and write about wh
 - [Two hours of Hongguo a day: How close are we to Amusing Ourselves to Death?](https://mp.weixin.qq.com/s/63wP56oHuWgKfjFgUZLOzA)
 - [DeepSeek lets AI direct AI. Reading the technical paper gave me chills.](https://mp.weixin.qq.com/s/TY5RQpJ6Zyw6dyVXN6H_3g)
 
-### Slow Variables · AI & Beyond
+### 艾瑞斯AI · AI & Beyond
 
 > Technology is accelerating. Thinking can take its time.
 
-Find **慢变量AI** in WeChat for my writing on large language models, agents, AI products, and the way technology changes people and society.
+Find **艾瑞斯AI** in WeChat for my writing on large language models, agents, AI products, and the way technology changes people and society.
 
 ---
 

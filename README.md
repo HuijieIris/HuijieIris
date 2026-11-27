@@ -15,7 +15,7 @@
 
 `EXPLORE` 探索 AI　·　`CREATE` 动手实践　·　`WRITE` 记录思考
 
-🌐 [个人网站](https://huijieiris.github.io/hj/) · 🚗 [开车逛好奇小镇](https://huijieiris.github.io/hj/drive/) · ✍️ [科技写作](https://huijieiris.github.io/hj/home/#writing) · 💬 微信公众号 **慢变量AI**
+🌐 [个人网站](https://huijieiris.github.io/hj/) · 🚗 [开车逛好奇小镇](https://huijieiris.github.io/hj/drive/) · ✍️ [科技写作](https://huijieiris.github.io/hj/home/#writing) · 💬 微信公众号 **艾瑞斯AI**
 
 ---
 
@@ -52,13 +52,13 @@ Codex · Dify · Supabase · Vercel · GitHub
 - [每天刷红果2小时，我们离《娱乐至死》还有多远？](https://mp.weixin.qq.com/s/63wP56oHuWgKfjFgUZLOzA)
 - [DeepSeek让AI指挥AI，看完技术原文我反而后背发凉](https://mp.weixin.qq.com/s/TY5RQpJ6Zyw6dyVXN6H_3g)
 
-### 慢变量AI · Slow Variables · AI & Beyond
+### 艾瑞斯AI · AI & Beyond
 
 > 技术在加速，思考不必赶路。
 
-我在「慢变量AI」记录 AI 技术与独立思考，关注大模型、Agent、AI 产品，以及技术发展背后人与社会的变化。
+我在「艾瑞斯AI」记录 AI 技术与独立思考，关注大模型、Agent、AI 产品，以及技术发展背后人与社会的变化。
 
-💬 在微信中搜索 **慢变量AI** · [查看文章精选](https://huijieiris.github.io/hj/home/#writing)
+💬 在微信中搜索 **艾瑞斯AI** · [查看文章精选](https://huijieiris.github.io/hj/home/#writing)
 
 ---
 
