@@ -25,7 +25,7 @@
 | --- | --- | --- |
 | 🗂️ **墨枢 · AI 应用中台** | 连接知识库、Agent、评测与发布，用运行追踪和 Case 回流持续检查应用质量 | [源码与界面](https://github.com/HuijieIris/moshu-ai-platform#readme) |
 | 🖼️ **商品场景图生成器** | 上传商品图，选择场景，生成并下载场景图片；使用 Dify、Supabase 与 Vercel | [源码](https://github.com/HuijieIris/product-scene-studio) · [在线体验](https://product-scene-studio-sooty.vercel.app/) |
-| **XiuPlay.ai** | 把游戏点子变成可试玩的 Web 或 Godot 原型，支持在本地审阅和迭代 | [源码](https://github.com/HuijieIris/XiuPlay.ai) |
+| **XiuPlay.ai** | 互动剧本游戏生成平台 | [源码](https://github.com/HuijieIris/XiuPlay.ai) |
 | **Personal-Agent** | 个人 Agent 项目 | [私有仓库](https://github.com/HuijieIris/Personal-Agent) |
 | **ai-clip-agent** | 从长视频提取高光片段，支持中文包装和成片确认 | [源码](https://github.com/HuijieIris/ai-clip-agent) |
 | **cyber-sansa-temple** | 用 Three.js 搭建可探索的赛博山寺，支持多人共处、问心求签和许愿 | [源码](https://github.com/HuijieIris/cyber-sansa-temple) |
